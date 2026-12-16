@@ -9,7 +9,7 @@ lookups that pivot from one to another (PubMed, Europe PMC, PubTator, ClinVar,
 MyVariant, MyGene, ClinicalTrials.gov, OncoKB, openFDA, Reactome, cBioPortal
 and more).
 
-Current version: **0.1.2**
+Current version: **0.1.3**
 
 It is packaged as a `.brxt` bundle. Install it from BAAM in
 Biorouter, or from a file:
